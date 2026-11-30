@@ -50,6 +50,11 @@
     "section": "Android"
   },
   {
+    "name": "AirPlay 2 Audio Sender Protocol — Unofficial Implementer RFC (Draft)",
+    "url": "https://github.com/lmcgartland/airplay2-rs/blob/master/AIRPLAY_2_SPEC.md",
+    "section": "Protocol Notes"
+  },
+  {
     "name": "AirPlay SDK",
     "url": "https://github.com/xfirefly/Airplay-SDK",
     "section": "Libraries and Protocol Implementations"

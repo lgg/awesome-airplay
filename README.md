@@ -162,6 +162,8 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 
 ## Protocol Notes
 
+- [AirPlay 2 Audio Sender Protocol — Unofficial Implementer RFC (Draft)](https://github.com/lmcgartland/airplay2-rs/blob/master/AIRPLAY_2_SPEC.md) - `Free` — Standalone, project-independent implementer guide for AirPlay 2 audio senders, covering Bonjour discovery and capabilities, pairing and authentication, control-channel setup, RTP audio, PTP timing, and multiroom. An unofficial reverse-engineering draft, not an Apple-published normative specification.
+
 - [Emanuele Cozzi's AirPlay 2 Notes](https://emanuelecozzi.net/docs/airplay2/) - `Free` — Reverse-engineering notes covering AirPlay 2 receiver behavior and protocol details.
 - [Unofficial AirPlay Protocol Specification](https://nto.github.io/AirPlay.html) - `Free` — Unofficial documentation of AirPlay and AirTunes behavior.
 - [pyatv AirPlay Stream Documentation](https://pyatv.dev/development/stream/) - `Free` — Developer notes on pyatv's AirPlay and RAOP streaming support.

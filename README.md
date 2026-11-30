@@ -139,6 +139,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 
 ## Libraries and Protocol Implementations
 
+- [airplay2-rs](https://github.com/lmcgartland/airplay2-rs) - `Open Source` `Free` · `AirPlay 2` — Alpha Rust audio sender library and terminal client for macOS and Linux, with AirPlay 1 fallback, PTP timing, and upstream-tested multiroom streaming; public API is unstable.
 - [java-airplay-lib](https://github.com/serezhka/java-airplay-lib) - `Open Source` `Free` · `AirPlay 2` — Java library for creating AirPlay 2 servers that behave like Apple TV.
 - [node-appletv](https://github.com/evandcoleman/node-appletv) - `Open Source` `Free` — Node.js library for controlling Apple TV devices over local network protocols. Remote control only; no AirPlay audio or video streaming.
 - [AirPlay SDK](https://github.com/xfirefly/Airplay-SDK) - `Paid` — Commercial Android and Windows AirPlay receiver SDK and sample binaries; source-code licensing is offered for sale.

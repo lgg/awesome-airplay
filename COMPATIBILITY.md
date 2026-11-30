@@ -107,6 +107,7 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 
 | Project | Platform | Protocol / mode | Audio | Mirroring | Video | Multiroom | Notes |
 | --- | --- | --- | :---: | :---: | :---: | :---: | --- |
+| [airplay2-rs](https://github.com/lmcgartland/airplay2-rs) | Rust / macOS / Linux / Raspberry Pi | AirPlay 1 / RAOP; AirPlay 2 audio (NTP/PTP) | ✓ | — | — | ✓ | Alpha GPL-3.0 sender with terminal UI and unstable library API. Upstream tested PTP group playback with HomePod mini and Samsung TV; individual stereo-pair members cannot be targeted. Windows support is not documented. |
 | [java-airplay-lib](https://github.com/serezhka/java-airplay-lib) | Java / cross-platform | AirPlay 2 (project claim) | ✓ | ✓ | ? | — | Library for building receivers; not a ready-to-run app. |
 | [node-appletv](https://github.com/evandcoleman/node-appletv) | Node.js | Apple TV control (not streaming) | — | — | — | — | Media Remote Protocol and control operations. |
 | [AirPlay SDK](https://github.com/xfirefly/Airplay-SDK) | Android / Windows SDK | AirPlay (version unverified) | ✓ | ✓ | ? | ? | Commercial SDK; licensing determines source availability. |

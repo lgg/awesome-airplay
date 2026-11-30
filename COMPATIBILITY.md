@@ -138,6 +138,7 @@ These README entries are not themselves general-purpose streaming senders/receiv
 | [AirBorne by Oligo Security](https://www.oligo.security/blog/airborne) | Security Research | AirPlay vulnerability research and defensive analysis. |
 | [Apple Security Releases](https://support.apple.com/en-us/100100) | Security Research | Official vulnerability and patch tracking. |
 | [Apple Platform Security](https://support.apple.com/guide/security/welcome/web) | Security Research | Apple platform security documentation. |
+| [AirPlay 2 Audio Sender Protocol — Unofficial Implementer RFC (Draft)](https://github.com/lmcgartland/airplay2-rs/blob/master/AIRPLAY_2_SPEC.md) | Protocol Notes | Standalone, project-independent sender implementation guide covering discovery, capabilities, pairing, control, RTP audio, PTP timing and multiroom; unofficial reverse-engineering draft, not an Apple-published normative specification. |
 | [Emanuele Cozzi's AirPlay 2 Notes](https://emanuelecozzi.net/docs/airplay2/) | Protocol Notes | Unpublished-protocol reverse-engineering notes. |
 | [Unofficial AirPlay Protocol Specification](https://nto.github.io/AirPlay.html) | Protocol Notes | AirPlay and AirTunes specification reference. |
 | [pyatv AirPlay Stream Documentation](https://pyatv.dev/development/stream/) | Protocol Notes | Development documentation for streaming in pyatv. |

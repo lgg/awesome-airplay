@@ -87,7 +87,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 ## Senders and Desktop Clients
 
 - [TuneBlade](https://www.tuneblade.com/) - `Freemium` — Windows tray utility for streaming system-wide audio to AirPlay receivers, including Apple TV, AirPort Express, AirPlay speakers, and Shairport-based receivers.
-- [AirSend](https://github.com/Pabldi08/AirSend) - `Open Source` `Free` · `AirPlay 2` — Pre-alpha Rust/Tauri Windows sender for HomePod AirPlay 2 audio; the released version has limited hardware validation, and synchronized multi-speaker playback is not yet established.
+- [AirSend](https://github.com/Pabldi08/AirSend) - `Open Source` `Free` · `AirPlay 2` — Windows WinUI/Rust system-audio sender with shared PTP timing, documented stereo-pair support and per-app capture on Windows 11; firmware-specific pair detection remains subject to hardware validation.
 - [OwnTone](https://owntone.github.io/owntone-server/) - `Open Source` `Free` · `AirPlay 2` — Headless media server and AirPlay 1/2 sender for Linux, FreeBSD, and macOS; plays local files, Spotify, and internet radio to speakers with multiroom support.
 - [WinPlay](https://github.com/dineshdhotrad/WinPlay) - `Open Source` `Free` · `AirPlay 2` — GPL-3.0 Windows 10/11 sender for system audio to HomePods, stereo pairs, and multiroom groups; also offers H.264 screen mirroring to Apple TV (project-reported features).
 - [AirFlash](https://github.com/Ding-Kyoma/AirFlash) - `Open Source` `Free` · `AirPlay 2` — Windows system/per-app audio sender for HomePods, including existing stereo pairs and software multiroom groups; Windows 10 validation is still pending.
@@ -98,6 +98,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [pyatv](https://pyatv.dev/) - `Open Source` `Free` · `RAOP` — Python library and CLI for discovery, RAOP audio, and video-by-URL; AirPlay 2 is used for pairing and remote control, not full AirPlay 2 audio streaming.
 - [Airfoil](https://rogueamoeba.com/airfoil/mac/) - `Paid` · `AirPlay 1` — macOS audio sender using AirPlay 1 connections even with compatible AirPlay 2 receivers; synchronizes playback across multiple AirPlay, Bluetooth, Chromecast and Sonos outputs. The Windows sender was retired in 2019.
 - [AirParrot](https://www.airsquirrels.com/airparrot/) - `Paid` · `AirPlay 2` — Commercial Windows/macOS app for screen mirroring and media-file playback on compatible AirPlay and Google Cast receivers; AirPlay 2 destination support does not guarantee native AirPlay 2 audio transport or synchronized multiroom.
+- [Unisson](https://unisson.jeremi.red/) - `Free` · `AirPlay 2` — Windows and macOS system-audio sender for HomePods, with a vendor-advertised 100 ms delay and optional cosmetic supporter features.
 
 ## Android
 
@@ -117,6 +118,9 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 
 - [AirConnect](https://github.com/philippe44/AirConnect) - `Open Source` `Free` · `AirPlay 1` — Bridge that exposes UPnP, Sonos, and Chromecast players as virtual AirPlay devices.
 - [BabelPod](https://github.com/afaden/BabelPod) - `Open Source` `Free` · `AirPlay 1` — Raspberry Pi audio relay for AirPlay speakers, Chromecast, Bluetooth, and line-in; its AirPlay 2 media capabilities are unverified.
+- [Music Assistant](https://github.com/music-assistant/server) - `Open Source` `Free` · `AirPlay 2` — Self-hosted music server with native AirPlay 2 and RAOP player support, coordinated multiroom playback, stereo pairs, and device metadata.
+- [autostream](https://github.com/lo-tech-systems/autostream) - `Free` · `AirPlay 2` — Raspberry Pi appliance that automatically streams vinyl, CDs and other audio inputs to AirPlay speakers using an OwnTone derivative; free for personal non-commercial use.
+- [owntone-mini](https://github.com/lo-tech-systems/owntone-mini) - `Free` · `AirPlay 2` — Minimal OwnTone fork for FIFO audio input and AirPlay output, with HomePod and Apple TV compatibility work; upstream describes it as personal and non-commercial.
 
 ## Commercial Receivers
 
@@ -144,6 +148,8 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [node-appletv](https://github.com/evandcoleman/node-appletv) - `Open Source` `Free` — Node.js library for controlling Apple TV devices over local network protocols. Remote control only; no AirPlay audio or video streaming.
 - [AirPlay SDK](https://github.com/xfirefly/Airplay-SDK) - `Paid` — Commercial Android and Windows AirPlay receiver SDK and sample binaries; source-code licensing is offered for sale.
 - [apsdk-public](https://github.com/air-display/apsdk-public) - `Open Source` `Free` — GPL-2.0 cross-platform C++ AirPlay receiver SDK with mirroring and video code; its required FairPlay submodule is private, so a public-source build cannot provide a working receiver on its own.
+- [cliairplay](https://github.com/music-assistant/airplay-cli) - `Open Source` `Free` · `AirPlay 2` — Music Assistant's unified RAOP and native AirPlay 2 sender CLI, with HAP, real-time and buffered transport, PTP, scheduled group starts and MediaRemote metadata.
+- [airplay2-rs (AirSend fork)](https://github.com/Pabldi08/airplay2-rs) - `Open Source` `Free` · `AirPlay 2` — AirSend-related fork of the Rust sender library; useful for comparing HomePod OS 27 group-ID parsing and timing fixes with upstream.
 
 ## Debugging and Discovery
 
@@ -153,6 +159,9 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [Wireshark](https://www.wireshark.org/) - `Open Source` `Free` — Packet analyzer for inspecting mDNS, RTSP, RTP, HTTP, and TLS traffic around AirPlay sessions.
 - [tcpdump](https://www.tcpdump.org/) - `Open Source` `Free` — Command-line packet capture tool for recording AirPlay discovery and streaming traffic before deeper analysis.
 - [Auto Accept AirPlay Requests](https://github.com/duddu/auto-accept-airplay-requests) - `Open Source` `Free` — macOS helper that automatically accepts AirPlay receiver prompts for trusted local setups.
+- [NQPTP](https://github.com/mikebrady/nqptp) - `Open Source` `Free` — PTP timing daemon used by Shairport Sync to provide clock information for AirPlay 2 audio; not a media sender or receiver.
+- [python-zeroconf](https://github.com/python-zeroconf/python-zeroconf) - `Open Source` `Free` — Python mDNS and DNS-SD library for browsing and resolving AirPlay and RAOP service advertisements.
+- [Home Assistant Apple TV integration](https://www.home-assistant.io/integrations/apple_tv/) - `Free` — Documentation for pyatv-based Apple TV and HomePod control, discovery and troubleshooting.
 
 ## Security Research
 
@@ -167,6 +176,18 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [Emanuele Cozzi's AirPlay 2 Notes](https://emanuelecozzi.net/docs/airplay2/) - `Free` — Reverse-engineering notes covering AirPlay 2 receiver behavior and protocol details.
 - [Unofficial AirPlay Protocol Specification](https://nto.github.io/AirPlay.html) - `Free` — Unofficial documentation of AirPlay and AirTunes behavior.
 - [pyatv AirPlay Stream Documentation](https://pyatv.dev/development/stream/) - `Free` — Developer notes on pyatv's AirPlay and RAOP streaming support.
+- [OpenAirPlay Unofficial AirPlay Specification](https://openairplay.github.io/airplay-spec/) - `Free` — Community protocol reference with discovery, capability and status bit tables, RTSP, RTP, pairing and mirroring notes; incomplete and unofficial.
+- [pyatv Protocol Documentation](https://pyatv.dev/documentation/protocols/) - `Free` — Technical documentation of AirPlay, HAP, MRP and other Apple device protocols, including remote-control tunneling.
+- [pyatv MRP DeviceInfoMessage schema](https://github.com/postlund/pyatv/blob/master/pyatv/protocols/mrp/protobuf/DeviceInfoMessage.proto) - `Free` — Protobuf definitions for device identity, group membership, cluster topology and tight synchronization metadata.
+- [pyatv MRP UpdateOutputDeviceMessage schema](https://github.com/postlund/pyatv/blob/master/pyatv/protocols/mrp/protobuf/UpdateOutputDeviceMessage.proto) - `Free` — Protobuf definitions for output-device descriptors, parent groups, cluster composition and volume metadata.
+- [Music Assistant AirPlay Provider Architecture](https://github.com/music-assistant/server/blob/dev/music_assistant/providers/airplay/README.md) - `Free` — Implementation notes for AirPlay route selection, stereo layouts, synchronized sessions, PTP and device pairing.
+- [cliairplay Protocol and Architecture Reference](https://github.com/music-assistant/airplay-cli/blob/main/DESIGN.md) - `Free` — Detailed sender design covering RAOP, native AirPlay 2, encrypted RTSP, PTP, stream anchors and MediaRemote.
+- [AirFlash Stereo and Audio Continuity Notes](https://github.com/Ding-Kyoma/AirFlash/blob/main/docs/audio-stereo-v3.md) - `Free` — Technical notes distinguishing native HomePod stereo from software channel mapping and documenting clock readiness, transport and recovery.
+- [AirSend HomePod OS 27 Compatibility Discussion](https://github.com/Pabldi08/AirSend/issues/24) - `Free` — Developer reports on compound group identifiers, PTP timing, RTSP setup and live audio behavior on HomePod OS 27.
+- [Autostream HomePod OS 27 User-Agent Compatibility](https://github.com/lo-tech-systems/autostream/issues/26) - `Free` — Public report of HomePod OS 27 connection failures resolved by changing the AirPlay User-Agent.
+- [pyatv HomePod Stereo State Compatibility](https://github.com/postlund/pyatv/issues/2916) - `Free` — Public report of incorrect HomePod stereo-pair power-state metadata, including a confirmation on HomePod OS 27.2.1.
+- [pyatv SRP Dependency Compatibility](https://github.com/postlund/pyatv/issues/2940) - `Free` — Public report of AirPlay remote-control tunnel failures caused by srptools 2.0.0 with pyatv 0.18.0, including a version-specific workaround.
+- [Apple HomePod Stereo Pair Guide](https://support.apple.com/guide/homepod/set-up-a-homepod-stereo-pair-apd1ed62a52a/homepod) - `Free` — Official guide to creating, assigning left/right channels, and unlinking native HomePod stereo pairs.
 
 ## Historical Projects
 

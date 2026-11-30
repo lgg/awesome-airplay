@@ -15,6 +15,11 @@
     "section": "Senders and Desktop Clients"
   },
   {
+    "name": "AirFlash Stereo and Audio Continuity Notes",
+    "url": "https://github.com/Ding-Kyoma/AirFlash/blob/main/docs/audio-stereo-v3.md",
+    "section": "Protocol Notes"
+  },
+  {
     "name": "Airfoil",
     "url": "https://rogueamoeba.com/airfoil/mac/",
     "section": "Senders and Desktop Clients"
@@ -40,6 +45,11 @@
     "section": "Android"
   },
   {
+    "name": "AirPlay 2 Audio Sender Protocol — Unofficial Implementer RFC (Draft)",
+    "url": "https://github.com/lmcgartland/airplay2-rs/blob/master/AIRPLAY_2_SPEC.md",
+    "section": "Protocol Notes"
+  },
+  {
     "name": "AirPlay Bridge",
     "url": "https://github.com/RiverFlowsInUUU/AirPlay-Bridge",
     "section": "Senders and Desktop Clients"
@@ -48,11 +58,6 @@
     "name": "AirPlay Receiver for Android",
     "url": "https://github.com/jqssun/android-airplay-server",
     "section": "Android"
-  },
-  {
-    "name": "AirPlay 2 Audio Sender Protocol — Unofficial Implementer RFC (Draft)",
-    "url": "https://github.com/lmcgartland/airplay2-rs/blob/master/AIRPLAY_2_SPEC.md",
-    "section": "Protocol Notes"
   },
   {
     "name": "AirPlay SDK",
@@ -65,11 +70,6 @@
     "section": "Hardware and DIY"
   },
   {
-    "name": "airplay2-rs",
-    "url": "https://github.com/lmcgartland/airplay2-rs",
-    "section": "Libraries and Protocol Implementations"
-  },
-  {
     "name": "AirPlay-Windows",
     "url": "https://github.com/moieric11/AirPlay-Windows",
     "section": "Screen Mirroring Receivers"
@@ -78,6 +78,16 @@
     "name": "Airplay.App",
     "url": "https://github.com/natsurainko/Airplay.App",
     "section": "Audio Receivers"
+  },
+  {
+    "name": "airplay2-rs",
+    "url": "https://github.com/lmcgartland/airplay2-rs",
+    "section": "Libraries and Protocol Implementations"
+  },
+  {
+    "name": "airplay2-rs (AirSend fork)",
+    "url": "https://github.com/Pabldi08/airplay2-rs",
+    "section": "Libraries and Protocol Implementations"
   },
   {
     "name": "airplayreceiver",
@@ -100,6 +110,11 @@
     "section": "Senders and Desktop Clients"
   },
   {
+    "name": "AirSend HomePod OS 27 Compatibility Discussion",
+    "url": "https://github.com/Pabldi08/AirSend/issues/24",
+    "section": "Protocol Notes"
+  },
+  {
     "name": "AirServer",
     "url": "https://www.airserver.com/Overview",
     "section": "Commercial Receivers"
@@ -113,6 +128,11 @@
     "name": "Android2Apple4Music",
     "url": "https://github.com/MarcPelberg/android2apple4music",
     "section": "Historical Projects"
+  },
+  {
+    "name": "Apple HomePod Stereo Pair Guide",
+    "url": "https://support.apple.com/guide/homepod/set-up-a-homepod-stereo-pair-apd1ed62a52a/homepod",
+    "section": "Protocol Notes"
   },
   {
     "name": "Apple Platform Security",
@@ -138,6 +158,16 @@
     "name": "Auto Accept AirPlay Requests",
     "url": "https://github.com/duddu/auto-accept-airplay-requests",
     "section": "Debugging and Discovery"
+  },
+  {
+    "name": "autostream",
+    "url": "https://github.com/lo-tech-systems/autostream",
+    "section": "Bridges and Multiroom"
+  },
+  {
+    "name": "Autostream HomePod OS 27 User-Agent Compatibility",
+    "url": "https://github.com/lo-tech-systems/autostream/issues/26",
+    "section": "Protocol Notes"
   },
   {
     "name": "Avahi",
@@ -175,6 +205,16 @@
     "section": "Android"
   },
   {
+    "name": "cliairplay",
+    "url": "https://github.com/music-assistant/airplay-cli",
+    "section": "Libraries and Protocol Implementations"
+  },
+  {
+    "name": "cliairplay Protocol and Architecture Reference",
+    "url": "https://github.com/music-assistant/airplay-cli/blob/main/DESIGN.md",
+    "section": "Protocol Notes"
+  },
+  {
     "name": "Discovery for iPhone",
     "url": "https://apps.apple.com/us/app/discovery-dns-sd-browser/id305441017",
     "section": "Debugging and Discovery"
@@ -188,6 +228,11 @@
     "name": "Emanuele Cozzi's AirPlay 2 Notes",
     "url": "https://emanuelecozzi.net/docs/airplay2/",
     "section": "Protocol Notes"
+  },
+  {
+    "name": "Home Assistant Apple TV integration",
+    "url": "https://www.home-assistant.io/integrations/apple_tv/",
+    "section": "Debugging and Discovery"
   },
   {
     "name": "HomePodCast",
@@ -210,9 +255,29 @@
     "section": "Commercial Receivers"
   },
   {
+    "name": "Music Assistant",
+    "url": "https://github.com/music-assistant/server",
+    "section": "Bridges and Multiroom"
+  },
+  {
+    "name": "Music Assistant AirPlay Provider Architecture",
+    "url": "https://github.com/music-assistant/server/blob/dev/music_assistant/providers/airplay/README.md",
+    "section": "Protocol Notes"
+  },
+  {
     "name": "node-appletv",
     "url": "https://github.com/evandcoleman/node-appletv",
     "section": "Libraries and Protocol Implementations"
+  },
+  {
+    "name": "NQPTP",
+    "url": "https://github.com/mikebrady/nqptp",
+    "section": "Debugging and Discovery"
+  },
+  {
+    "name": "OpenAirPlay Unofficial AirPlay Specification",
+    "url": "https://openairplay.github.io/airplay-spec/",
+    "section": "Protocol Notes"
   },
   {
     "name": "openairplay/airplay2-receiver",
@@ -228,6 +293,11 @@
     "name": "OwnTone",
     "url": "https://owntone.github.io/owntone-server/",
     "section": "Senders and Desktop Clients"
+  },
+  {
+    "name": "owntone-mini",
+    "url": "https://github.com/lo-tech-systems/owntone-mini",
+    "section": "Bridges and Multiroom"
   },
   {
     "name": "PiP",
@@ -268,6 +338,36 @@
     "name": "pyatv AirPlay Stream Documentation",
     "url": "https://pyatv.dev/development/stream/",
     "section": "Protocol Notes"
+  },
+  {
+    "name": "pyatv HomePod Stereo State Compatibility",
+    "url": "https://github.com/postlund/pyatv/issues/2916",
+    "section": "Protocol Notes"
+  },
+  {
+    "name": "pyatv MRP DeviceInfoMessage schema",
+    "url": "https://github.com/postlund/pyatv/blob/master/pyatv/protocols/mrp/protobuf/DeviceInfoMessage.proto",
+    "section": "Protocol Notes"
+  },
+  {
+    "name": "pyatv MRP UpdateOutputDeviceMessage schema",
+    "url": "https://github.com/postlund/pyatv/blob/master/pyatv/protocols/mrp/protobuf/UpdateOutputDeviceMessage.proto",
+    "section": "Protocol Notes"
+  },
+  {
+    "name": "pyatv Protocol Documentation",
+    "url": "https://pyatv.dev/documentation/protocols/",
+    "section": "Protocol Notes"
+  },
+  {
+    "name": "pyatv SRP Dependency Compatibility",
+    "url": "https://github.com/postlund/pyatv/issues/2940",
+    "section": "Protocol Notes"
+  },
+  {
+    "name": "python-zeroconf",
+    "url": "https://github.com/python-zeroconf/python-zeroconf",
+    "section": "Debugging and Discovery"
   },
   {
     "name": "raspi-play",
@@ -317,6 +417,11 @@
   {
     "name": "TuneBlade",
     "url": "https://www.tuneblade.com/",
+    "section": "Senders and Desktop Clients"
+  },
+  {
+    "name": "Unisson",
+    "url": "https://unisson.jeremi.red/",
     "section": "Senders and Desktop Clients"
   },
   {

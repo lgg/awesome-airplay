@@ -2,7 +2,7 @@
 
 [Back to Awesome AirPlay](README.md) · [Contribution rules](CONTRIBUTING.md)
 
-This companion catalog covers **every resource listed in the README**. Capabilities below are based on linked upstream descriptions and are **not independently tested interoperability guarantees**. Editorial review: October 2026.
+This companion catalog covers **every resource listed in the README**. Capabilities below are based on linked upstream descriptions and are **not independently tested interoperability guarantees**. Editorial review: November 2026.
 
 ## How to read the matrix
 
@@ -41,7 +41,7 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | Project | Platform | Protocol / mode | Audio | Mirroring | Video | Multiroom | Notes |
 | --- | --- | --- | :---: | :---: | :---: | :---: | --- |
 | [TuneBlade](https://www.tuneblade.com/) | Windows | AirPlay (version unverified) | ✓ | — | — | ? | System-wide audio sender; trial/free version may have restrictions. |
-| [AirSend](https://github.com/Pabldi08/AirSend) | Windows | AirPlay 2 (pre-alpha sender) | ✓ | — | — | — | Released 0.1.7 tested in one HomePod 2nd-gen setup; other receiver types remain unverified. Multi-device streaming is experimental and does not synchronize receiver clocks; proposed group support is not in the published release. |
+| [AirSend](https://github.com/Pabldi08/AirSend) | Windows x64 | AirPlay 2 native audio | ✓ | — | — | ◐ | Release 0.3.0 includes WinUI 3 and shared PTP playback for compatible HomePods; native stereo discovery and acoustic synchronization across firmware versions still require hardware validation. Per-app capture on Windows 11. |
 | [OwnTone](https://owntone.github.io/owntone-server/) | Linux / FreeBSD / macOS | AirPlay 1 / 2 | ✓ | — | — | ✓ | Media server **sending** to AirPlay 1/2 speakers; supports synchronized multiroom playback. |
 | [WinPlay](https://github.com/dineshdhotrad/WinPlay) | Windows 10/11 | AirPlay 2 (project claim) | ✓ | ✓ | — | ✓ | Upstream claims ALAC system audio, stereo groups and H.264 mirroring to Apple TV. |
 | [AirFlash](https://github.com/Ding-Kyoma/AirFlash) | Windows 10/11 x64 | AirPlay 2 native audio sender | ✓ | — | — | ✓ | Upstream documents existing two-HomePod stereo pairs and software stereo/multiroom groups, but mixed hardware acceptance and Windows 10 qualification remain incomplete. Specific-app capture requires Windows build 20348+. |
@@ -52,6 +52,7 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | [pyatv](https://pyatv.dev/) | Python / CLI | RAOP for audio; AirPlay 2 control | ✓ | — | ✓ | — | Video by URL, not mirroring. Pairing/control is not AirPlay 2 audio transport. |
 | [Airfoil](https://rogueamoeba.com/airfoil/mac/) | macOS 14.4+ (v5.13); Windows sender retired | AirPlay 1 streaming to compatible AirPlay 2 hardware | ✓ | — | — | ✓ | Vendor documents AirPlay 1 connections and synchronized output to multiple devices (also Bluetooth/Chromecast); not native AirPlay 2 sender transport. macOS v5.13 fixed tvOS 27/HomePod OS 27 compatibility. Windows Airfoil Satellite is receiver-only. |
 | [AirParrot](https://www.airsquirrels.com/airparrot/) | Windows / macOS | AirPlay and AirPlay 2 destinations | ✓ | ✓ | ◐ | ? | Vendor documents media-file streaming to compatible AirPlay receivers as well as mirroring; standalone video support varies by destination. Simultaneous connections do not demonstrate synchronized AirPlay 2 multiroom. |
+| [Unisson](https://unisson.jeremi.red/) | Windows 10/11 / macOS 14+ | AirPlay 2 (vendor claim) | ✓ | — | — | ? | Free core streaming; advertised latency is not independently measured, and native stereo-pair interoperability is not established here. |
 
 ### Android apps
 
@@ -77,6 +78,9 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | --- | --- | --- | :---: | :---: | :---: | :---: | --- |
 | [AirConnect](https://github.com/philippe44/AirConnect) | Cross-platform bridge | AirPlay 1 / RAOP | ✓ | — | — | ◐ | Can target existing Sonos/Chromecast groups, but is not an AirPlay 2 synchronized-audio implementation. |
 | [BabelPod](https://github.com/afaden/BabelPod) | Raspberry Pi | AirTunes / RAOP; AP2 not verified | ✓ | — | — | ? | Audio relay. Pinned dependencies do not prove complete AirPlay 2 support. |
+| [Music Assistant](https://github.com/music-assistant/server) | Self-hosted server / Linux / containers | AirPlay 1 / native AirPlay 2 | ✓ | — | — | ✓ | Provider documents PTP-based synchronization, device-specific fallback routes and stereo-pair support; individual firmware compatibility varies. |
+| [autostream](https://github.com/lo-tech-systems/autostream) | Raspberry Pi OS Lite 64-bit | AirPlay 1 / 2 via OwnTone derivative | ✓ | — | — | ✓ | Upstream advertises stereo-paired HomePods and multiroom; proprietary/non-commercial terms mean no open-source badge for the appliance. |
+| [owntone-mini](https://github.com/lo-tech-systems/owntone-mini) | Linux / C | AirPlay 1 / 2 | ✓ | — | — | ? | Focused audio relay used by autostream; separate multiroom behavior not independently established. Upstream describes personal non-commercial use. |
 
 ### Commercial receivers
 
@@ -112,6 +116,8 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | [node-appletv](https://github.com/evandcoleman/node-appletv) | Node.js | Apple TV control (not streaming) | — | — | — | — | Media Remote Protocol and control operations. |
 | [AirPlay SDK](https://github.com/xfirefly/Airplay-SDK) | Android / Windows SDK | AirPlay (version unverified) | ✓ | ✓ | ? | ? | Commercial SDK; licensing determines source availability. |
 | [apsdk-public](https://github.com/air-display/apsdk-public) | C++ / Windows, macOS, Linux, Android, iOS | AirPlay receiver (version unverified) | ? | ◐ | ◐ | — | Upstream advertises screen mirroring and standalone video, but the required FairPlay submodule is private. A build without it compiles but is nonfunctional; do not treat this as a complete public-source receiver. |
+| [cliairplay](https://github.com/music-assistant/airplay-cli) | CLI / Linux / macOS | RAOP / AirPlay 2 native and compatibility modes | ✓ | — | — | ✓ | Reads PCM from stdin; shared PTP daemon coordinates group starts. Hardware-specific compatibility varies. |
+| [airplay2-rs (AirSend fork)](https://github.com/Pabldi08/airplay2-rs) | Rust | AirPlay 1 / 2 sender | ✓ | — | — | ◐ | Fork-specific development and hardware validation vary; inspect the exact revision and its license before reuse. |
 
 ### Historical implementations
 
@@ -146,6 +152,21 @@ These README entries are not themselves general-purpose streaming senders/receiv
 | [Awesome Self Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Related Awesome Lists | Related resource collection, not a single receiver. |
 | [Awesome Broadcasting](https://github.com/ebu/awesome-broadcasting) | Related Awesome Lists | Related resource collection, not a single receiver. |
 | [Awesome Audio Visualization](https://github.com/willianjusten/awesome-audio-visualization) | Related Awesome Lists | Related resource collection, not a single receiver. |
+| [NQPTP](https://github.com/mikebrady/nqptp) | Debugging and Discovery | PTP monitoring and shared clock data for Shairport Sync; requires exclusive access to UDP 319 and 320. |
+| [python-zeroconf](https://github.com/python-zeroconf/python-zeroconf) | Debugging and Discovery | LGPL-2.1-or-later discovery library; does not implement AirPlay media transport. |
+| [Home Assistant Apple TV integration](https://www.home-assistant.io/integrations/apple_tv/) | Debugging and Discovery | Integration guide for local control and diagnostics; not a standalone AirPlay 2 audio sender. |
+| [OpenAirPlay Unofficial AirPlay Specification](https://openairplay.github.io/airplay-spec/) | Protocol Notes | Reverse-engineered protocol reference; unknown feature bits should not be treated as established capabilities. |
+| [pyatv Protocol Documentation](https://pyatv.dev/documentation/protocols/) | Protocol Notes | Protocol walkthroughs and example messages; not a guarantee of current firmware behavior. |
+| [pyatv MRP DeviceInfoMessage schema](https://github.com/postlund/pyatv/blob/master/pyatv/protocols/mrp/protobuf/DeviceInfoMessage.proto) | Protocol Notes | Schema reference for MRP topology; optional fields and undocumented enum values are not proof of native stereo. |
+| [pyatv MRP UpdateOutputDeviceMessage schema](https://github.com/postlund/pyatv/blob/master/pyatv/protocols/mrp/protobuf/UpdateOutputDeviceMessage.proto) | Protocol Notes | Useful for comparing logical output groups with physical device membership. |
+| [Music Assistant AirPlay Provider Architecture](https://github.com/music-assistant/server/blob/dev/music_assistant/providers/airplay/README.md) | Protocol Notes | Developer documentation for the AirPlay provider; describes current upstream implementation rather than an Apple specification. |
+| [cliairplay Protocol and Architecture Reference](https://github.com/music-assistant/airplay-cli/blob/main/DESIGN.md) | Protocol Notes | Implementation-specific protocol and architecture guide; complements general AirPlay specifications. |
+| [AirFlash Stereo and Audio Continuity Notes](https://github.com/Ding-Kyoma/AirFlash/blob/main/docs/audio-stereo-v3.md) | Protocol Notes | Describes native full-stereo delivery versus software left/right mapping; experimental paths require hardware validation. |
+| [AirSend HomePod OS 27 Compatibility Discussion](https://github.com/Pabldi08/AirSend/issues/24) | Protocol Notes | Public upstream troubleshooting discussion; observations depend on firmware and tested hardware. |
+| [Autostream HomePod OS 27 User-Agent Compatibility](https://github.com/lo-tech-systems/autostream/issues/26) | Protocol Notes | Specific upstream compatibility report; does not imply all HTTP 403 responses have the same cause. |
+| [pyatv HomePod Stereo State Compatibility](https://github.com/postlund/pyatv/issues/2916) | Protocol Notes | Firmware-specific MRP behavior report; useful for distinguishing control-state issues from playback failures. |
+| [pyatv SRP Dependency Compatibility](https://github.com/postlund/pyatv/issues/2940) | Protocol Notes | Dependency compatibility reference; check current pyatv releases before using older dependency versions. |
+| [Apple HomePod Stereo Pair Guide](https://support.apple.com/guide/homepod/set-up-a-homepod-stereo-pair-apd1ed62a52a/homepod) | Protocol Notes | Apple user-facing reference for stereo configuration; not a wire-protocol specification. |
 
 ## Maintenance
 

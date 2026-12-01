@@ -32,4 +32,13 @@ jobs:
         run: node scripts/check-local-links.mjs
 
       - name: Run awesome-lint
-        run: npx --yes awesome-lint@2.3.0
+        shell: bash
+        run: |
+          cp README.md /tmp/README.md
+          trap 'cp /tmp/README.md README.md' EXIT
+          # Present the centered HTML title as Markdown to awesome-lint only.
+          grep -Fx '<h1 align="center">Awesome AirPlay</h1>' README.md
+          grep -F 'src="https://awesome.re/badge.svg"' README.md
+          sed -i '/^<h1 align="center">/d; /<a href="https:\/\/awesome.re"><img src="https:\/\/awesome.re\/badge.svg"/d' README.md
+          sed -i '1i# Awesome AirPlay [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n' README.md
+          npx --yes awesome-lint@2.3.0

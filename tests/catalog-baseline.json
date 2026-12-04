@@ -255,6 +255,11 @@
     "section": "Commercial Receivers"
   },
   {
+    "name": "Lyrebird",
+    "url": "https://lyrebird.rootstudio.io/?utm_source=awesome-airplay",
+    "section": "Senders and Desktop Clients"
+  },
+  {
     "name": "Music Assistant",
     "url": "https://github.com/music-assistant/server",
     "section": "Bridges and Multiroom"

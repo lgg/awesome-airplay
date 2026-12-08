@@ -99,6 +99,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [pyatv](https://pyatv.dev/) - `Open Source` `Free` · `RAOP` — Python library and CLI for discovery, RAOP audio, and video-by-URL; AirPlay 2 is used for pairing and remote control, not full AirPlay 2 audio streaming.
 - [Airfoil](https://rogueamoeba.com/airfoil/mac/) - `Paid` · `AirPlay 1` — macOS audio sender using AirPlay 1 connections even with compatible AirPlay 2 receivers; synchronizes playback across multiple AirPlay, Bluetooth, Chromecast and Sonos outputs. The Windows sender was retired in 2019.
 - [AirParrot](https://www.airsquirrels.com/airparrot/) - `Paid` · `AirPlay 2` — Commercial Windows/macOS app for screen mirroring and media-file playback on compatible AirPlay and Google Cast receivers; AirPlay 2 destination support does not guarantee native AirPlay 2 audio transport or synchronized multiroom.
+- [Lyrebird](https://lyrebird.rootstudio.io/?utm_source=awesome-airplay) - `Freemium` · `AirPlay 2` — Windows tray app that streams system audio, or only selected apps, to HomePods, HomePod stereo pairs, Apple TV and several speakers at once; offers a roughly 0.15 s real-time mode and shows track info on the iPhone. Free for 30 minutes of streaming a day; Pro is a one-time purchase.
 - [Unisson](https://unisson.jeremi.red/) - `Free` · `AirPlay 2` — Windows and macOS system-audio sender for HomePods, with a vendor-advertised 100 ms delay and optional cosmetic supporter features.
 
 ## Android

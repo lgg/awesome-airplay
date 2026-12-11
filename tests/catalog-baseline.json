@@ -330,6 +330,11 @@
     "section": "Historical Projects"
   },
   {
+    "name": "Plays",
+    "url": "https://github.com/velocityzen/Plays",
+    "section": "Senders and Desktop Clients"
+  },
+  {
     "name": "PulseAudio RAOP Modules",
     "url": "https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/Modules/#module-raop-discover",
     "section": "Linux Audio Stack"

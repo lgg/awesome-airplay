@@ -112,6 +112,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [ScreenDock](https://github.com/tarek369/screendock) - `Open Source` `Freemium` — GPLv3 Android/Android TV receiver for screen mirroring, AirPlay audio, and video playback; streaming music is free, while the Play Store limits mirroring/video without the one-time Pro unlock.
 - [AirPlay Receiver for Android](https://github.com/jqssun/android-airplay-server) - `Open Source` `Free` · `AirPlay 2 (Legacy)` — GPL-3.0 UxPlay-based Android 7.0+ and Android TV receiver with audio, screen mirroring, and HLS video. Legacy-mode limitations apply; DRM content is unsupported.
 - [centuryplay](https://github.com/g8row/centuryplay) - `Open Source` `Free` · `AirPlay 2` — AGPL-3.0 Android 11+ audio sender supporting AirPlay 1 (RAOP) and AirPlay 2, ALAC streaming, per-speaker volume, and multiroom playback. Some apps block audio capture; HomePod and Sonos interoperability is not fully verified.
+- [AirPulse](https://github.com/lancer1234/AirPulse) - `Open Source` `Free` · `AirPlay 2` — Android phone, tablet and Android TV / Google TV sender that streams captured playback audio to HomePod and other AirPlay 2 speakers, with TV remote volume-key takeover, local speaker auto-mute to avoid echo, and 48 kHz continuous phase resampling.
 
 ## Related Streaming Technologies
 

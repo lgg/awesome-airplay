@@ -425,6 +425,11 @@
     "section": "Debugging and Discovery"
   },
   {
+    "name": "ThrowBeam",
+    "url": "https://github.com/juracm/throwbeam",
+    "section": "Senders and Desktop Clients"
+  },
+  {
     "name": "TuneBlade",
     "url": "https://www.tuneblade.com/",
     "section": "Senders and Desktop Clients"

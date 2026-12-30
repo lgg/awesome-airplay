@@ -103,6 +103,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [AirParrot](https://www.airsquirrels.com/airparrot/) - `Paid` · `AirPlay 2` — Commercial Windows/macOS app for screen mirroring and media-file playback on compatible AirPlay and Google Cast receivers; AirPlay 2 destination support does not guarantee native AirPlay 2 audio transport or synchronized multiroom.
 - [Lyrebird](https://lyrebird.rootstudio.io/) - `Freemium` · `AirPlay 2` — Windows tray app that streams system audio, or only selected apps, to HomePods, HomePod stereo pairs, Apple TV and several speakers at once; offers a vendor-advertised roughly 0.15 s real-time mode and shows track info on the iPhone. Free for 30 minutes of streaming a day; Pro is a one-time purchase.
 - [Unisson](https://unisson.jeremi.red/) - `Free` · `AirPlay 2` — Windows and macOS system-audio sender for HomePods, with a vendor-advertised 100 ms delay and optional cosmetic supporter features.
+- [Tonecarry](https://tonecarry.reelary.app/) - `Freemium` · `AirPlay 2` — Windows tray app that sends system audio, or the sound of one app, to HomePods, Apple TV, AirPlay 2 speakers and Macs with AirPlay Receiver on. The free version is limited to 15 minutes per connection.
 
 ## Android
 

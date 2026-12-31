@@ -93,6 +93,7 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | [AirServer](https://www.airserver.com/Overview) | Windows / macOS / Xbox / hardware | AirPlay (version unverified) | ✓ | ✓ | ? | ? | Commercial receiver; features depend on platform. |
 | [Reflector](https://www.airsquirrels.com/reflector) | Windows / macOS | AirPlay (version unverified) | ✓ | ✓ | ? | — | Emphasis on mirroring, recording and several simultaneous displays. |
 | [LonelyScreen](https://www.lonelyscreen.com/) | Windows / macOS | AirPlay (version unverified) | ? | ✓ | — | — | iPhone and iPad mirroring. |
+| [Castpane](https://castpane.com/) | Windows | AirPlay (version unverified) | ✓ | ✓ | ? | ? | iPhone, iPad and Mac mirroring with sound; free connections end after 15 minutes. |
 
 ### Hardware and DIY
 

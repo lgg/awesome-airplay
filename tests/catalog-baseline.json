@@ -205,6 +205,11 @@
     "section": "Bridges and Multiroom"
   },
   {
+    "name": "Castpane",
+    "url": "https://castpane.com/",
+    "section": "Commercial Receivers"
+  },
+  {
     "name": "centuryplay",
     "url": "https://github.com/g8row/centuryplay",
     "section": "Android"

@@ -132,6 +132,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [AirServer](https://www.airserver.com/Overview) - `Paid` — Commercial receiver for AirPlay, Google Cast, and Miracast on Windows, macOS, Xbox, Surface Hub, and dedicated hardware.
 - [Reflector](https://www.airsquirrels.com/reflector) - `Paid` — Commercial AirPlay, Google Cast, and Miracast receiver for macOS and Windows with recording and multi-device mirroring.
 - [LonelyScreen](https://www.lonelyscreen.com/) - `Paid` — AirPlay receiver for Windows and macOS focused on iPhone and iPad screen mirroring.
+- [Castpane](https://castpane.com/) - `Freemium` — Windows receiver for iPhone, iPad and Mac screen mirroring with sound. The free version is limited to 15 minutes per connection; the one-time upgrade removes the limit and adds recording.
 
 ## Hardware and DIY
 

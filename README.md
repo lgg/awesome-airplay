@@ -98,6 +98,7 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [Plays](https://github.com/velocityzen/Plays) - `Open Source` `Free` · `AirPlay 2` — macOS and Linux video and audio player that sends files to an Apple TV or AirPlay TV by URL, as they are, repackaged or re-encoded as the TV needs, and their sound to an AirPlay 2 or AirPlay 1 speaker.
 - [ThrowBeam](https://github.com/juracm/throwbeam) - `Open Source` `Free` · `AirPlay 2` — Linux Wayland and PipeWire desktop app and CLI for H.264 screen mirroring, virtual display extension, and lossless ALAC audio-only casting to Apple TV, AirPlay 2 TVs, and AirPlay 2 speakers; single-receiver sessions only (no synchronized multiroom).
 - [Unisson](https://unisson.jeremi.red/) - `Free` · `AirPlay 2` — Windows and macOS system-audio sender for HomePods, with a vendor-advertised 100 ms delay and optional cosmetic supporter features.
+- [Tonecarry](https://tonecarry.reelary.app/) - `Freemium` · `AirPlay 2` — Windows tray app that sends system audio, or the sound of one app, to HomePods, Apple TV, AirPlay 2 speakers and Macs with AirPlay Receiver on. The free version is limited to 15 minutes per connection.
 
 ## Android
 

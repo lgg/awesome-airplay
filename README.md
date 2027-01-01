@@ -21,7 +21,7 @@
 
 AirPlay is Apple's wireless media protocol family for audio, video, screen mirroring, and device discovery. This list focuses on practical tools for Linux, Windows, Android, Raspberry Pi, home audio, development, and defensive research.
 
-For detailed protocol, audio, mirroring, video, multiroom and platform information, see the [Compatibility Matrix](COMPATIBILITY.md). This list uses deliberately minimal labels.
+For detailed protocol, audio, mirroring, video, multiroom and platform information, see the [Compatibility Matrix](COMPATIBILITY.md). This list uses deliberately minimal labels and includes only free resources or freemium resources with meaningful ongoing free use.
 
 ## Contents
 
@@ -32,7 +32,6 @@ For detailed protocol, audio, mirroring, video, multiroom and platform informati
 - [Android](#android)
 - [Related Streaming Technologies](#related-streaming-technologies)
 - [Bridges and Multiroom](#bridges-and-multiroom)
-- [Commercial Receivers](#commercial-receivers)
 - [Hardware and DIY](#hardware-and-diy)
 - [Linux Audio Stack](#linux-audio-stack)
 - [Libraries and Protocol Implementations](#libraries-and-protocol-implementations)
@@ -46,13 +45,13 @@ For detailed protocol, audio, mirroring, video, multiroom and platform informati
 
 To keep the README scannable, use **at most three inline-code labels per resource**: licensing, pricing, and optionally **one verified protocol** (separated by a middle dot, `·`). List actual features in the description and compatibility matrix, not as additional badges.
 
-`Open Source` — Source code with an explicit open-source license; source-available alone is insufficient.
+`Open Source` — Source code with an explicit open-source license; source-available alone is insufficient. Eligible open-source resources must provide genuine practical, development, or research value.
 
 `Free` — Meaningful ongoing core use without payment.
 
-`Freemium` — Meaningful ongoing free use with optional paid extras.
+`Freemium` — At least one useful core function can be used regularly without payment; optional paid upgrades or additional functions are acceptable. State consequential free-tier restrictions in the description.
 
-`Paid` — Meaningful ongoing use requires payment (trial-only is not freemium).
+Paid-only products, trials, demos and previews designed solely to demonstrate a paid product are not eligible. Recurring usage allowances qualify only if they support a genuinely useful AirPlay workflow; frequent interruptions that prevent practical ongoing use do not qualify. See the [contribution guidelines](CONTRIBUTING.md) for details.
 
 `AirPlay 1` — Documented original AirPlay/AirTunes implementation, including RAOP.
 
@@ -98,15 +97,11 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [pyatv](https://pyatv.dev/) - `Open Source` `Free` · `RAOP` — Python library and CLI for discovery, RAOP audio, and video-by-URL; AirPlay 2 is used for pairing and remote control, not full AirPlay 2 audio streaming.
 - [Plays](https://github.com/velocityzen/Plays) - `Open Source` `Free` · `AirPlay 2` — macOS and Linux video and audio player that sends files to an Apple TV or AirPlay TV by URL, as they are, repackaged or re-encoded as the TV needs, and their sound to an AirPlay 2 or AirPlay 1 speaker.
 - [ThrowBeam](https://github.com/juracm/throwbeam) - `Open Source` `Free` · `AirPlay 2` — Linux Wayland and PipeWire desktop app and CLI for H.264 screen mirroring, virtual display extension, and lossless ALAC audio-only casting to Apple TV, AirPlay 2 TVs, and AirPlay 2 speakers; single-receiver sessions only (no synchronized multiroom).
-- [Airfoil](https://rogueamoeba.com/airfoil/mac/) - `Paid` · `AirPlay 1` — macOS audio sender using AirPlay 1 connections even with compatible AirPlay 2 receivers; synchronizes playback across multiple AirPlay, Bluetooth, Chromecast and Sonos outputs. The Windows sender was retired in 2019.
-- [AirParrot](https://www.airsquirrels.com/airparrot/) - `Paid` · `AirPlay 2` — Commercial Windows/macOS app for screen mirroring and media-file playback on compatible AirPlay and Google Cast receivers; AirPlay 2 destination support does not guarantee native AirPlay 2 audio transport or synchronized multiroom.
 - [Unisson](https://unisson.jeremi.red/) - `Free` · `AirPlay 2` — Windows and macOS system-audio sender for HomePods, with a vendor-advertised 100 ms delay and optional cosmetic supporter features.
 
 ## Android
 
-- [AirMusic](https://www.airmusic.app/) - `Paid` · `AirPlay 2` — Android app for streaming audio from many apps to AirPlay, DLNA, Sonos, Google Cast, HEOS, Fire TV, Roku, and other receivers. A free trial is available; uninterrupted streaming requires a paid license.
-- [AirPin PRO](https://play.google.com/store/apps/details?id=com.waxrain.airplaydmr3) - `Paid` — Android AirPlay and DLNA receiver for phones, tablets, TV boxes, and projectors.
-- [AirReceiver](https://play.google.com/store/apps/details?id=com.softmedia.receiver) - `Paid` — Android TV and Android box receiver for AirPlay, Google Cast, wireless display, and DLNA.
+- [AirPin PRO ad](https://play.google.com/store/apps/details?id=com.waxrain.airplayer2) - `Freemium` — Android AirPlay and DLNA receiver for phones, tablets, TV boxes, and projectors. Free version displays brief advertisements at the start of streaming; Pro removes ads and unlocks additional features.
 - [ScreenDock](https://github.com/tarek369/screendock) - `Open Source` `Freemium` — GPLv3 Android/Android TV receiver for screen mirroring, AirPlay audio, and video playback; music streaming is free without a time limit; the Play Store version limits mirroring and video to 5 minutes followed by a 30-minute cooldown, removed by the one-time Pro unlock.
 - [AirPlay Receiver for Android](https://github.com/jqssun/android-airplay-server) - `Open Source` `Free` · `AirPlay 2 (Legacy)` — GPL-3.0 UxPlay-based Android 7.0+ and Android TV receiver with audio, screen mirroring, and HLS video. Legacy-mode limitations apply; DRM content is unsupported.
 - [centuryplay](https://github.com/g8row/centuryplay) - `Open Source` `Free` · `AirPlay 2` — AGPL-3.0 Android 11+ audio sender supporting AirPlay 1 (RAOP) and AirPlay 2, ALAC streaming, per-speaker volume, and multiroom playback. Some apps block audio capture; HomePod and Sonos interoperability is not fully verified.
@@ -123,12 +118,6 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [Music Assistant](https://github.com/music-assistant/server) - `Open Source` `Free` · `AirPlay 2` — Self-hosted music server with native AirPlay 2 and RAOP player support, coordinated multiroom playback, stereo pairs, and device metadata.
 - [autostream](https://github.com/lo-tech-systems/autostream) - `Free` · `AirPlay 2` — Raspberry Pi appliance that automatically streams vinyl, CDs and other audio inputs to AirPlay speakers using an OwnTone derivative; free for personal non-commercial use.
 - [owntone-mini](https://github.com/lo-tech-systems/owntone-mini) - `Free` · `AirPlay 2` — Minimal OwnTone fork for FIFO audio input and AirPlay output, with HomePod and Apple TV compatibility work; upstream describes it as personal and non-commercial.
-
-## Commercial Receivers
-
-- [AirServer](https://www.airserver.com/Overview) - `Paid` — Commercial receiver for AirPlay, Google Cast, and Miracast on Windows, macOS, Xbox, Surface Hub, and dedicated hardware.
-- [Reflector](https://www.airsquirrels.com/reflector) - `Paid` — Commercial AirPlay, Google Cast, and Miracast receiver for macOS and Windows with recording and multi-device mirroring.
-- [LonelyScreen](https://www.lonelyscreen.com/) - `Paid` — AirPlay receiver for Windows and macOS focused on iPhone and iPad screen mirroring.
 
 ## Hardware and DIY
 
@@ -148,7 +137,6 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [airplay2-rs](https://github.com/lmcgartland/airplay2-rs) - `Open Source` `Free` · `AirPlay 2` — Alpha Rust audio sender library and terminal client for macOS and Linux, with AirPlay 1 fallback, PTP timing, and upstream-tested multiroom streaming; public API is unstable.
 - [java-airplay-lib](https://github.com/serezhka/java-airplay-lib) - `Open Source` `Free` · `AirPlay 2` — Java library for creating AirPlay 2 servers that behave like Apple TV.
 - [node-appletv](https://github.com/evandcoleman/node-appletv) - `Open Source` `Free` — Node.js library for controlling Apple TV devices over local network protocols. Remote control only; no AirPlay audio or video streaming.
-- [AirPlay SDK](https://github.com/xfirefly/Airplay-SDK) - `Paid` — Commercial Android and Windows AirPlay receiver SDK and sample binaries; source-code licensing is offered for sale.
 - [apsdk-public](https://github.com/air-display/apsdk-public) - `Open Source` `Free` — GPL-2.0 cross-platform C++ AirPlay receiver SDK with mirroring and video code; its required FairPlay submodule is private, so a public-source build cannot provide a working receiver on its own.
 - [cliairplay](https://github.com/music-assistant/airplay-cli) - `Open Source` `Free` · `AirPlay 2` — Music Assistant's unified RAOP and native AirPlay 2 sender CLI, with HAP, real-time and buffered transport, PTP, scheduled group starts and MediaRemote metadata.
 - [airplay2-rs (AirSend fork)](https://github.com/Pabldi08/airplay2-rs) - `Open Source` `Free` · `AirPlay 2` — AirSend-related fork of the Rust sender library; useful for comparing HomePod OS 27 group-ID parsing and timing fixes with upstream.

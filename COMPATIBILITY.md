@@ -51,17 +51,13 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | [pyatv](https://pyatv.dev/) | Python / CLI | RAOP for audio; AirPlay 2 control | ✓ | — | ✓ | — | Video by URL, not mirroring. Pairing/control is not AirPlay 2 audio transport. |
 | [Plays](https://github.com/velocityzen/Plays) | macOS / Linux | AirPlay 2 realtime audio and video by URL; RAOP for AirPlay 1 speakers | ✓ | — | ✓ | — | Video player sending files to a TV by URL from its own server, with HDR10, HLG and Dolby Vision to TVs that show them; sound goes to one speaker at a time. Upstream checked an AirPlay 2 speaker, an Apple TV and another make's AirPlay TV on macOS; Linux and AirPlay 1 speakers are not yet checked on hardware. Speakers with a password and speaker groups are unsupported. |
 | [ThrowBeam](https://github.com/juracm/throwbeam) | Linux (Wayland / PipeWire; .deb & Flatpak) | AirPlay 2 mirroring, virtual display & realtime ALAC audio (NTP/PTP) | ✓ | ✓ | — | — | Tested daily by the author on Ubuntu GNOME Wayland with Apple TV; Audio-Only mode uses an isolated PipeWire virtual sink and skips ScreenCast. Third-party AirPlay 2 TVs, HomePods, and ARM64 builds are supported via protocol specs and compatibility tests and still need wider hardware validation; X11 screen capture and synchronized multiroom are unsupported. |
-| [Airfoil](https://rogueamoeba.com/airfoil/mac/) | macOS 14.4+ (v5.13); Windows sender retired | AirPlay 1 streaming to compatible AirPlay 2 hardware | ✓ | — | — | ✓ | Vendor documents AirPlay 1 connections and synchronized output to multiple devices (also Bluetooth/Chromecast); not native AirPlay 2 sender transport. macOS v5.13 fixed tvOS 27/HomePod OS 27 compatibility. Windows Airfoil Satellite is receiver-only. |
-| [AirParrot](https://www.airsquirrels.com/airparrot/) | Windows / macOS | AirPlay and AirPlay 2 destinations | ✓ | ✓ | ◐ | ? | Vendor documents media-file streaming to compatible AirPlay receivers as well as mirroring; standalone video support varies by destination. Simultaneous connections do not demonstrate synchronized AirPlay 2 multiroom. |
 | [Unisson](https://unisson.jeremi.red/) | Windows 10/11 / macOS 14+ | AirPlay 2 (vendor claim) | ✓ | — | — | ? | Free core streaming; advertised latency is not independently measured, and native stereo-pair interoperability is not established here. |
 
 ### Android apps
 
 | Project | Platform | Protocol / mode | Audio | Mirroring | Video | Multiroom | Notes |
 | --- | --- | --- | :---: | :---: | :---: | :---: | --- |
-| [AirMusic](https://www.airmusic.app/) | Android 10+ | AirPlay 1 / 2 | ✓ | — | — | ✓ | Vendor documents synchronized AirPlay 2 multiroom and HomePod stereo pairs. Trial inserts a test signal after 10 minutes; app capture and mixed-protocol sync have limitations. |
-| [AirPin PRO](https://play.google.com/store/apps/details?id=com.waxrain.airplaydmr3) | Android / Android TV | AirPlay (version unverified) | ✓ | ✓ | ? | — | Commercial receiver also supporting DLNA. |
-| [AirReceiver](https://play.google.com/store/apps/details?id=com.softmedia.receiver) | Android TV / boxes | AirPlay (version unverified) | ✓ | ✓ | ? | — | Also supports other wireless-display technologies. |
+| [AirPin PRO ad](https://play.google.com/store/apps/details?id=com.waxrain.airplayer2) | Android / Android TV | AirPlay (version unverified) | ✓ | ✓ | ? | — | Also supports DLNA. Free version shows a brief startup banner ad; Pro removes ads and unlocks extra features (including up to four simultaneous screens). No free streaming time limit is stated by the vendor. |
 | [ScreenDock](https://github.com/tarek369/screendock) | Android / Android TV | AirPlay (version unverified) | ✓ | ✓ | ✓ | — | Upstream documents web/YouTube AirPlay video; music streaming is free without a time limit; Play Store mirroring/video is limited to 5 minutes followed by a 30-minute cooldown, removed by the one-time Pro unlock. DRM and AirPlay 2 multiroom unavailable. |
 | [AirPlay Receiver for Android](https://github.com/jqssun/android-airplay-server) | Android 7+ / Android TV | AirPlay 2 (UxPlay legacy) | ✓ | ✓ | ◐ | — | HLS available; no DRM; UxPlay legacy restrictions apply. |
 | [centuryplay](https://github.com/g8row/centuryplay) | Android 11+ | AirPlay 1 (RAOP); AirPlay 2 realtime (upstream claim) | ✓ | — | — | ✓ | ALAC audio; multiroom verified upstream with Shairport Sync, while HomePod/Sonos AirPlay 2 playback is mostly expected rather than device-verified. App capture restrictions and FairPlay-only receiver limitations apply. |
@@ -82,14 +78,6 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | [Music Assistant](https://github.com/music-assistant/server) | Self-hosted server / Linux / containers | AirPlay 1 / native AirPlay 2 | ✓ | — | — | ✓ | Provider documents PTP-based synchronization, device-specific fallback routes and stereo-pair support; individual firmware compatibility varies. |
 | [autostream](https://github.com/lo-tech-systems/autostream) | Raspberry Pi OS Lite 64-bit | AirPlay 1 / 2 via OwnTone derivative | ✓ | — | — | ✓ | Upstream advertises stereo-paired HomePods and multiroom; proprietary/non-commercial terms mean no open-source badge for the appliance. |
 | [owntone-mini](https://github.com/lo-tech-systems/owntone-mini) | Linux / C | AirPlay 1 / 2 | ✓ | — | — | ? | Focused audio relay used by autostream; separate multiroom behavior not independently established. Upstream describes personal non-commercial use. |
-
-### Commercial receivers
-
-| Project | Platform | Protocol / mode | Audio | Mirroring | Video | Multiroom | Notes |
-| --- | --- | --- | :---: | :---: | :---: | :---: | --- |
-| [AirServer](https://www.airserver.com/Overview) | Windows / macOS / Xbox / hardware | AirPlay (version unverified) | ✓ | ✓ | ? | ? | Commercial receiver; features depend on platform. |
-| [Reflector](https://www.airsquirrels.com/reflector) | Windows / macOS | AirPlay (version unverified) | ✓ | ✓ | ? | — | Emphasis on mirroring, recording and several simultaneous displays. |
-| [LonelyScreen](https://www.lonelyscreen.com/) | Windows / macOS | AirPlay (version unverified) | ? | ✓ | — | — | iPhone and iPad mirroring. |
 
 ### Hardware and DIY
 
@@ -115,7 +103,6 @@ This companion catalog covers **every resource listed in the README**. Capabilit
 | [airplay2-rs](https://github.com/lmcgartland/airplay2-rs) | Rust / macOS / Linux / Raspberry Pi | AirPlay 1 / RAOP; AirPlay 2 audio (NTP/PTP) | ✓ | — | — | ✓ | Alpha GPL-3.0 sender with terminal UI and unstable library API. Upstream tested PTP group playback with HomePod mini and Samsung TV; individual stereo-pair members cannot be targeted. Windows support is not documented. |
 | [java-airplay-lib](https://github.com/serezhka/java-airplay-lib) | Java / cross-platform | AirPlay 2 (project claim) | ✓ | ✓ | ? | — | Library for building receivers; not a ready-to-run app. |
 | [node-appletv](https://github.com/evandcoleman/node-appletv) | Node.js | Apple TV control (not streaming) | — | — | — | — | Media Remote Protocol and control operations. |
-| [AirPlay SDK](https://github.com/xfirefly/Airplay-SDK) | Android / Windows SDK | AirPlay (version unverified) | ✓ | ✓ | ? | ? | Commercial SDK; licensing determines source availability. |
 | [apsdk-public](https://github.com/air-display/apsdk-public) | C++ / Windows, macOS, Linux, Android, iOS | AirPlay receiver (version unverified) | ? | ◐ | ◐ | — | Upstream advertises screen mirroring and standalone video, but the required FairPlay submodule is private. A build without it compiles but is nonfunctional; do not treat this as a complete public-source receiver. |
 | [cliairplay](https://github.com/music-assistant/airplay-cli) | CLI / Linux / macOS | RAOP / AirPlay 2 native and compatibility modes | ✓ | — | — | ✓ | Reads PCM from stdin; shared PTP daemon coordinates group starts. Hardware-specific compatibility varies. |
 | [airplay2-rs (AirSend fork)](https://github.com/Pabldi08/airplay2-rs) | Rust | AirPlay 1 / 2 sender | ✓ | — | — | ◐ | Fork-specific development and hardware validation vary; inspect the exact revision and its license before reuse. |

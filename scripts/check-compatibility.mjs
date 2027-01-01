@@ -11,7 +11,6 @@ const groupMap = new Map([
   ['Android','Android apps'],
   ['Related Streaming Technologies','Related, non-AirPlay streaming'],
   ['Bridges and Multiroom','Bridges and relays'],
-  ['Commercial Receivers','Commercial receivers'],
   ['Hardware and DIY','Hardware and DIY'],
   ['Linux Audio Stack','Linux audio integration'],
   ['Libraries and Protocol Implementations','Libraries and protocol implementations'],
@@ -19,7 +18,7 @@ const groupMap = new Map([
 ]);
 const referenceGroups = new Set(['Debugging and Discovery','Security Research','Protocol Notes','Related Awesome Lists']);
 const inverseGroups = new Map([...groupMap].map(([a,b])=>[b,a]));
-const prices = new Set(['Free','Freemium','Paid']);
+const prices = new Set(['Free','Freemium']);
 const protocols = new Set(['AirPlay 1','AirPlay 2','AirPlay 2 (Legacy)','RAOP','Custom Protocol']);
 const allowed = new Set(['Open Source',...prices,...protocols]);
 const flags = new Set(['✓','◐','?','—']);
@@ -90,6 +89,7 @@ export function validate(readme, matrix) {
     if (!parts[1].trim().endsWith('.')) issues.push('Missing final period: '+name);
     const tags=[...parts[0].matchAll(/\x60([^\x60]+)\x60/g)].map(x=>x[1]);
     if (tags.length>3) issues.push('Too many badges: '+name);
+    if (tags.includes('Paid')) issues.push('Paid-only resource is not eligible: '+name);
     if (tags.some(x=>!allowed.has(x))) issues.push('Unknown badge: '+name);
     if (tags.filter(x=>prices.has(x)).length!==1) issues.push('Pricing badge invalid: '+name);
     if (tags.filter(x=>x==='Open Source').length>1) issues.push('Duplicate license badge: '+name);

@@ -253,3 +253,7 @@ test('partial multiroom flags explain exact sync limitations for experimental re
     assert.match(line,/sync|PTP|NTP/i);
   }
 });
+
+test('paid-only pricing badge is rejected by catalog policy',()=>{
+  fails(readme.replace(line,line.replace('`Free`','`Paid`')),matrix,'Paid-only resource is not eligible');
+});

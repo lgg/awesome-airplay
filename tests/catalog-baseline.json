@@ -20,28 +20,13 @@
     "section": "Protocol Notes"
   },
   {
-    "name": "Airfoil",
-    "url": "https://rogueamoeba.com/airfoil/mac/",
-    "section": "Senders and Desktop Clients"
-  },
-  {
     "name": "AirGlass",
     "url": "https://github.com/jdkuk/AirGlass",
     "section": "Screen Mirroring Receivers"
   },
   {
-    "name": "AirMusic",
-    "url": "https://www.airmusic.app/",
-    "section": "Android"
-  },
-  {
-    "name": "AirParrot",
-    "url": "https://www.airsquirrels.com/airparrot/",
-    "section": "Senders and Desktop Clients"
-  },
-  {
-    "name": "AirPin PRO",
-    "url": "https://play.google.com/store/apps/details?id=com.waxrain.airplaydmr3",
+    "name": "AirPin PRO ad",
+    "url": "https://play.google.com/store/apps/details?id=com.waxrain.airplayer2",
     "section": "Android"
   },
   {
@@ -58,11 +43,6 @@
     "name": "AirPlay Receiver for Android",
     "url": "https://github.com/jqssun/android-airplay-server",
     "section": "Android"
-  },
-  {
-    "name": "AirPlay SDK",
-    "url": "https://github.com/xfirefly/Airplay-SDK",
-    "section": "Libraries and Protocol Implementations"
   },
   {
     "name": "airplay-esp32",
@@ -100,11 +80,6 @@
     "section": "Android"
   },
   {
-    "name": "AirReceiver",
-    "url": "https://play.google.com/store/apps/details?id=com.softmedia.receiver",
-    "section": "Android"
-  },
-  {
     "name": "AirSend",
     "url": "https://github.com/Pabldi08/AirSend",
     "section": "Senders and Desktop Clients"
@@ -113,11 +88,6 @@
     "name": "AirSend HomePod OS 27 Compatibility Discussion",
     "url": "https://github.com/Pabldi08/AirSend/issues/24",
     "section": "Protocol Notes"
-  },
-  {
-    "name": "AirServer",
-    "url": "https://www.airserver.com/Overview",
-    "section": "Commercial Receivers"
   },
   {
     "name": "AirSonos",
@@ -250,11 +220,6 @@
     "section": "Screen Mirroring Receivers"
   },
   {
-    "name": "LonelyScreen",
-    "url": "https://www.lonelyscreen.com/",
-    "section": "Commercial Receivers"
-  },
-  {
     "name": "Music Assistant",
     "url": "https://github.com/music-assistant/server",
     "section": "Bridges and Multiroom"
@@ -378,11 +343,6 @@
     "name": "raspi-play",
     "url": "https://github.com/N8WM/raspi-play",
     "section": "Hardware and DIY"
-  },
-  {
-    "name": "Reflector",
-    "url": "https://www.airsquirrels.com/reflector",
-    "section": "Commercial Receivers"
   },
   {
     "name": "rpi-audio-receiver",

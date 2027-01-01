@@ -1,11 +1,12 @@
 # Contributing
 
-Thanks for helping improve Awesome AirPlay.
+Thanks for helping improve Awesome AirPlay. This is a curated list of useful, accessible resources, not a complete directory or an advertising opportunity.
 
 ## Guidelines
 
 - Make sure the item is directly related to AirPlay, RAOP, AirPlay 2, AirPlay-compatible receivers, senders, bridges, debugging, or defensive security research.
-- Prefer projects that are maintained, documented, and useful to someone building or troubleshooting an AirPlay setup. Clearly disclose pre-alpha status, missing proprietary runtime components, and unsupported current hardware/OS combinations.
+- Prefer projects that are maintained, documented, and useful to someone building or troubleshooting an AirPlay setup. Open-source code must have real practical, development, or research value; a repository alone does not qualify. Clearly disclose pre-alpha status, missing proprietary runtime components, and unsupported current hardware/OS combinations.
+- **Free or meaningful freemium only:** Paid-only resources are not eligible. Commercial or proprietary software may be listed if at least one core function provides genuine, ongoing free value. Optional paid upgrades are acceptable. Trials, demos, previews, and introductory credits intended solely for evaluating a paid product do not qualify. Assess limits in context: a recurring allowance must support a practical AirPlay workflow, not merely a few minutes of interrupted playback. Ad-supported access can qualify if it remains genuinely useful. Disclose the free features and actual limits, with first-party evidence.
 - Add one link per pull request when possible.
 - **Update [COMPATIBILITY.md](COMPATIBILITY.md) in the same PR** whenever a README entry is added, removed, renamed, or its URL/capabilities change. Keep its Markdown tables contiguous: a blank line inside a table makes following resource rows render outside it.
 - For intentional resource additions, removals, renames, URL or category changes, also update the reviewed [catalog inventory](tests/catalog-baseline.json). This third snapshot prevents identical accidental deletions in README and matrix from passing CI. Do not edit it for descriptions or capability-only corrections.
@@ -17,8 +18,8 @@ Thanks for helping improve Awesome AirPlay.
 
 - Keep descriptions concise, neutral, and ending with a period.
 - Put verified labels before the em dash (—) introducing the description. Separate an optional protocol label with ` · `, and avoid repeating obvious label content.
-- Put commercial tools in the most relevant section and avoid affiliate links.
-- Put abandoned or mainly historical projects in the Historical Projects section.
+- Put eligible freemium tools in the most relevant functional section and avoid affiliate links. Disclose author, commercial, or affiliate connections.
+- Put eligible abandoned or mainly historical projects in the Historical Projects section. Remove resources that no longer provide meaningful free access.
 - Do not add piracy, cracked apps, exploit code, or instructions for attacking devices.
 - Check that every link works before opening a pull request. Use canonical HTTPS URLs; do not add plain HTTP resource links. Verify app-platform restrictions against the official store page.
 
@@ -28,16 +29,15 @@ Use the same inline-code labels and definitions as the [README](README.md#resour
 
 - `Open Source`: publicly available source code **with an explicit open-source license**. A GitHub repository or source-available, non-commercial-only license is not sufficient.
 - `Free`: core functionality or the linked informational resource is freely available without payment.
-- `Freemium`: a meaningful free workflow is available, with optional paid features or usage limits.
-- `Paid`: meaningful ongoing use requires payment, even when a trial or preview is available.
+- `Freemium`: at least one useful core function is available for regular use without payment; optional paid features or reasonable usage limits are acceptable.
 
-For applications and services, assign one pricing label and include `Open Source` only if its license supports that claim. Optionally add **one** verified protocol label after a middle dot (` · `): `AirPlay 1`, `AirPlay 2`, `AirPlay 2 (Legacy)`, `RAOP`, or `Custom Protocol`. Use **at most three** inline-code labels (license, price, protocol). Functional labels like `Audio`, `Video`, `Multiroom`, `Screen Mirroring` and `Control` belong in prose and the matrix, not the compact README tag row.
+For applications and services, assign `Free` or `Freemium` and include `Open Source` only if its license supports that claim. Optionally add **one** verified protocol label after a middle dot (` · `): `AirPlay 1`, `AirPlay 2`, `AirPlay 2 (Legacy)`, `RAOP`, or `Custom Protocol`. Use **at most three** inline-code labels (license, price, protocol). Functional labels like `Audio`, `Video`, `Multiroom`, `Screen Mirroring` and `Control` belong in prose and the matrix, not the compact README tag row.
 
 Do not apply a version badge to discovery-only modules or UI toggles which do not implement a streaming protocol; describe their role in prose and the matrix. Distinguish AirPlay 2 streaming from legacy-mode support and AirPlay 2 pairing/control. Note limited HLS, DRM restrictions, audio-only, mirroring-only, and build/platform constraints in [COMPATIBILITY.md](COMPATIBILITY.md). When evidence is insufficient, use `?` in the matrix and omit the protocol badge in the README; unverified is not unsupported.
 
 For documentation, research, specifications, or tutorials, `Free` may be appropriate if the linked content is publicly accessible; do not apply `Open Source` merely because a webpage is readable. Do not label entries under Related Awesome Lists.
 
-Check the project's licensing and pricing pages, official app-store listing, and/or repository license before claiming a label. If the information cannot be verified, omit the uncertain label rather than guessing. For partial multiroom support distinguish clock synchronization, actual coordinated playback and unfinished work; multiple sessions alone are not multiroom. Mention important restrictions (such as non-commercial-only licenses or time-limited trials) in the description where useful. Do not treat a limited free trial as `Freemium` if meaningful ongoing usage requires payment.
+Check the project's licensing and pricing pages, official app-store listing, and/or repository license before claiming a label. If a pricing model cannot be verified, defer inclusion rather than guessing; omit uncertain license or protocol labels. For partial multiroom support distinguish clock synchronization, actual coordinated playback and unfinished work; multiple sessions alone are not multiroom. Mention important restrictions (such as non-commercial-only licenses or time-limited trials) in the description where useful. Do not include paid-only resources or products whose only free access is a trial or demo. For `Freemium` entries, document the actual free features, time limits, cooldowns, ads, or other consequential restrictions. A useful recurring free workflow must be demonstrated; the label is not a substitute for editorial review.
 
 ## Quality Bar
 

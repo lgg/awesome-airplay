@@ -56,7 +56,10 @@ Run all checks before submitting:
 node --test tests/*.test.mjs
 node scripts/check-compatibility.mjs
 bash scripts/check-links.sh
-npx --yes awesome-lint@2.3.0
 ```
 
+CI also runs awesome-lint 2.3.0 using a temporary Markdown-compatible version of the centered HTML title and badge. Run the workflow's lint step for the equivalent local check.
+
 The compatibility check verifies matching README/matrix names and URLs against a separately committed inventory, flags duplicate URLs and unregistered or duplicate section headings, unsupported list markers, exact table headers/separators/row continuity, README contents anchors, badges and positive protocol claims. New resource sections must be added to the checker's category map. Tests cover malformed data as well as known recent entries. Linkguard checks repository-local Markdown references, images and heading anchors; CI uses the same pinned version. The wrapper also rejects unresolved local review results (such as links escaping the repository), rather than treating them as advisory. The catalog validator retains the project-specific section/contents order and matrix checks. External GitHub and website links must still be verified against their authoritative sources before PRs. These checks cannot independently prove upstream feature claims, live external link availability or hardware interoperability. For uncertain features, document the exact upstream claim and its limitations instead of guessing.
+
+A separate weekly or manually triggered Linkguard audit checks external URLs and permanent redirects. This audit is not a PR or push merge gate: rate limits, geography, access restrictions, and temporary network failures require manual review before changing catalog entries. CI does not automatically rewrite links. Run it from GitHub Actions using this repository's catalog workflow.

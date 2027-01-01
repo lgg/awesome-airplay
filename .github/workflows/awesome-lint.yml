@@ -9,16 +9,23 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: awesome-airplay-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   awesome-lint:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       - name: Set up Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'
 
@@ -28,8 +35,10 @@ jobs:
       - name: Check README and compatibility matrix
         run: node scripts/check-compatibility.mjs
 
-      - name: Check local file and image links
-        run: node scripts/check-local-links.mjs
+      - name: Set up uv for Linkguard
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Validate Markdown links and anchors
+        run: bash scripts/check-links.sh
 
       - name: Run awesome-lint
         shell: bash

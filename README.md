@@ -87,7 +87,6 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 
 ## Senders and Desktop Clients
 
-- [TuneBlade](https://www.tuneblade.com/) - `Freemium` — Windows tray utility for streaming system-wide audio to AirPlay receivers, including Apple TV, AirPort Express, AirPlay speakers, and Shairport-based receivers.
 - [AirSend](https://github.com/Pabldi08/AirSend) - `Open Source` `Free` · `AirPlay 2` — Windows WinUI/Rust system-audio sender with shared PTP timing, documented stereo-pair support and per-app capture on Windows 11; firmware-specific pair detection remains subject to hardware validation.
 - [OwnTone](https://owntone.github.io/owntone-server/) - `Open Source` `Free` · `AirPlay 2` — Headless media server and AirPlay 1/2 sender for Linux, FreeBSD, and macOS; plays local files, Spotify, and internet radio to speakers with multiroom support.
 - [WinPlay](https://github.com/dineshdhotrad/WinPlay) - `Open Source` `Free` · `AirPlay 2` — GPL-3.0 Windows 10/11 sender for system audio to HomePods, stereo pairs, and multiroom groups; also offers H.264 screen mirroring to Apple TV (project-reported features).
@@ -101,16 +100,14 @@ Licensing, pricing and availability may change. Self-hosting and hardware can ha
 - [ThrowBeam](https://github.com/juracm/throwbeam) - `Open Source` `Free` · `AirPlay 2` — Linux Wayland and PipeWire desktop app and CLI for H.264 screen mirroring, virtual display extension, and lossless ALAC audio-only casting to Apple TV, AirPlay 2 TVs, and AirPlay 2 speakers; single-receiver sessions only (no synchronized multiroom).
 - [Airfoil](https://rogueamoeba.com/airfoil/mac/) - `Paid` · `AirPlay 1` — macOS audio sender using AirPlay 1 connections even with compatible AirPlay 2 receivers; synchronizes playback across multiple AirPlay, Bluetooth, Chromecast and Sonos outputs. The Windows sender was retired in 2019.
 - [AirParrot](https://www.airsquirrels.com/airparrot/) - `Paid` · `AirPlay 2` — Commercial Windows/macOS app for screen mirroring and media-file playback on compatible AirPlay and Google Cast receivers; AirPlay 2 destination support does not guarantee native AirPlay 2 audio transport or synchronized multiroom.
-- [Lyrebird](https://lyrebird.rootstudio.io/) - `Freemium` · `AirPlay 2` — Windows tray app that streams system audio, or only selected apps, to HomePods, HomePod stereo pairs, Apple TV and several speakers at once; offers a vendor-advertised roughly 0.15 s real-time mode and shows track info on the iPhone. Free for 30 minutes of streaming a day; Pro is a one-time purchase.
 - [Unisson](https://unisson.jeremi.red/) - `Free` · `AirPlay 2` — Windows and macOS system-audio sender for HomePods, with a vendor-advertised 100 ms delay and optional cosmetic supporter features.
 
 ## Android
 
 - [AirMusic](https://www.airmusic.app/) - `Paid` · `AirPlay 2` — Android app for streaming audio from many apps to AirPlay, DLNA, Sonos, Google Cast, HEOS, Fire TV, Roku, and other receivers. A free trial is available; uninterrupted streaming requires a paid license.
-- [AirScreen](https://www.airscreen.app/) - `Freemium` — Android receiver app for AirPlay, Google Cast, Miracast, and DLNA, commonly used on Android TV boxes and Fire TV devices.
 - [AirPin PRO](https://play.google.com/store/apps/details?id=com.waxrain.airplaydmr3) - `Paid` — Android AirPlay and DLNA receiver for phones, tablets, TV boxes, and projectors.
 - [AirReceiver](https://play.google.com/store/apps/details?id=com.softmedia.receiver) - `Paid` — Android TV and Android box receiver for AirPlay, Google Cast, wireless display, and DLNA.
-- [ScreenDock](https://github.com/tarek369/screendock) - `Open Source` `Freemium` — GPLv3 Android/Android TV receiver for screen mirroring, AirPlay audio, and video playback; streaming music is free, while the Play Store limits mirroring/video without the one-time Pro unlock.
+- [ScreenDock](https://github.com/tarek369/screendock) - `Open Source` `Freemium` — GPLv3 Android/Android TV receiver for screen mirroring, AirPlay audio, and video playback; music streaming is free without a time limit; the Play Store version limits mirroring and video to 5 minutes followed by a 30-minute cooldown, removed by the one-time Pro unlock.
 - [AirPlay Receiver for Android](https://github.com/jqssun/android-airplay-server) - `Open Source` `Free` · `AirPlay 2 (Legacy)` — GPL-3.0 UxPlay-based Android 7.0+ and Android TV receiver with audio, screen mirroring, and HLS video. Legacy-mode limitations apply; DRM content is unsupported.
 - [centuryplay](https://github.com/g8row/centuryplay) - `Open Source` `Free` · `AirPlay 2` — AGPL-3.0 Android 11+ audio sender supporting AirPlay 1 (RAOP) and AirPlay 2, ALAC streaming, per-speaker volume, and multiroom playback. Some apps block audio capture; HomePod and Sonos interoperability is not fully verified.
 - [AirPulse](https://github.com/lancer1234/AirPulse) - `Open Source` `Free` · `AirPlay 2` — AirPlay 2 audio sender for Android, Android TV and Google TV, with system audio capture, TV remote volume control and automatic local speaker muting. DRM-protected audio capture is unsupported.

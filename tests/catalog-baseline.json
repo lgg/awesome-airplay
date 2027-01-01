@@ -105,11 +105,6 @@
     "section": "Android"
   },
   {
-    "name": "AirScreen",
-    "url": "https://www.airscreen.app/",
-    "section": "Android"
-  },
-  {
     "name": "AirSend",
     "url": "https://github.com/Pabldi08/AirSend",
     "section": "Senders and Desktop Clients"
@@ -258,11 +253,6 @@
     "name": "LonelyScreen",
     "url": "https://www.lonelyscreen.com/",
     "section": "Commercial Receivers"
-  },
-  {
-    "name": "Lyrebird",
-    "url": "https://lyrebird.rootstudio.io/",
-    "section": "Senders and Desktop Clients"
   },
   {
     "name": "Music Assistant",
@@ -432,11 +422,6 @@
   {
     "name": "ThrowBeam",
     "url": "https://github.com/juracm/throwbeam",
-    "section": "Senders and Desktop Clients"
-  },
-  {
-    "name": "TuneBlade",
-    "url": "https://www.tuneblade.com/",
     "section": "Senders and Desktop Clients"
   },
   {
